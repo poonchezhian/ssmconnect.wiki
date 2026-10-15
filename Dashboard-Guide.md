@@ -2,8 +2,9 @@
 
 ## The top
 
-- **Three status pills:** *Connections* (running or stopped), *AWS sign-in* (OK, or which account needs signing in) and *AWS tools* (CLI and plugin installed). Hover a pill for details.
-- **The summary line** says how many connections are up. Red cards show the reason.
+- **Three status pills:** *Connections* (for example "3 of 8 up"), *AWS sign-in* (OK, or "needs sign-in") and *AWS tools* (CLI and plugin installed). The first two always describe the sign-in you are looking at and change when you switch accounts. Hover a pill for details.
+- **Sign in with one click:** when the *AWS sign-in* pill turns red, click it. Your browser opens, you sign in, and the pill turns green by itself. A server card with an expired sign-in also gets a **Sign in** button. Accounts that share one company sign-in need only one visit to the browser.
+- **The summary line** says how many connections of the current sign-in are up, and when you have several sign-ins it adds the total across all of them. Red cards show the reason. The tray icon always covers everything.
 - **Organization chips** appear when your sign-in has more than one AWS account.
 - **Account switcher** in the header: see [AWS Accounts and Organizations](AWS-Accounts-and-Organizations).
 
@@ -28,7 +29,7 @@ Buttons on a card: **PuTTY** and **WinSCP** for Linux servers, **Remote Desktop*
 | **Stop** | Closes every connection. Open sessions drop. Your servers in AWS are not touched. |
 | **Restart** | Closes and reopens every connection. Use it after your PC wakes from sleep or when a card shows a problem. |
 
-A button with nothing to do (for example Start while already running) is dimmed but still shows a hover note that says why.
+Start is green, Stop is red, Restart is amber and the main action (**Add / change servers...**) is teal. Buttons are raised with a gloss and a soft shadow, lift slightly when you hover and press down when you click. A button with nothing to do (for example Start while already running) is faded but still shows a hover note that says why.
 
 **Add / change servers...** opens the setup wizard to find servers and choose which ones to connect.
 

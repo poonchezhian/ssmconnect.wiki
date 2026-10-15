@@ -2,6 +2,11 @@
 
 The full list with downloads and checksums is on the [Releases page](https://github.com/poonchezhian/ssmconnect/releases).
 
+## 1.0.42
+- **One-click sign-in:** click the red AWS sign-in pill, or the new **Sign in** button on an affected server card, and your browser opens. Accounts under one company sign-in need just one visit.
+- **Status row follows the account you view:** the Connections pill, the AWS sign-in pill and the summary now describe the selected sign-in. The summary also shows the total across all accounts when you have several.
+- **Coloured, embossed buttons:** Start is green, Stop red, Restart amber, the main action teal. Glossy edges, soft shadows, a short hover lift and a press effect, on the toolbar and on every server card.
+
 ## 1.0.41
 - **Accounts screen:** one collapsed line per sign-in; expand to see its organization accounts. Duplicate entries for the same sign-in or AWS account are merged.
 - **Rescan finds new organizations:** a scan now looks for AWS accounts added under your sign-in and scans every organization, not only those with saved servers.

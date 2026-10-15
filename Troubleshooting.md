@@ -3,8 +3,8 @@
 | Symptom | What to do |
 |---|---|
 | A server shows **SSM ready: No** | The SSM Agent is not running on it, or its instance role lacks SSM permissions (for example `AmazonSSMManagedInstanceCore`). |
-| "Your AWS sign-in has expired" | **AWS > Sign in again**, or **Sign in again** in the wizard. |
-| The AWS pill is red and names an account | That account's sign-in expired. Use **AWS > Sign in again**. |
+| "Your AWS sign-in has expired" | Click the red **AWS sign-in** pill (or the **Sign in** button on the server card). Your browser opens; sign in and the pill turns green. **AWS > Sign in again** does the same. |
+| The AWS pill is red | The sign-in of the account you are viewing has expired. Click the pill to sign in. Other accounts are checked separately when you switch to them. |
 | A card is amber or red | Read the message on the card. It says what to do: sign in, install a tool, start the connections, or free a port that is in use. |
 | "Port already in use" | Another program uses that local port. Close it or restart SSMConnect. SSMConnect never takes over a busy port on purpose. |
 | Tunnel "stopped for safety" | A port was found reachable from the network. Restart the connections; if it repeats, check for another program using the port. |
